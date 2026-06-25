@@ -3,7 +3,7 @@
 A portfolio-ready full-stack D&D character management app with clean onboarding, local-first setup, and email/password authentication as the primary login flow.
 
 ## Project Description
-D&D Character Generator is a full-stack web application that allows users to register, log in, and manage character records. This version is intentionally structured for recruiter and collaborator readability, with separate backend/frontend apps, environment templates, and clear run instructions.
+D&D Character Generator is a full-stack web application that allows users to register, log in, and manage character records. This version is intentionally structured for readability, with separate backend/frontend apps, environment templates, and clear run instructions.
 
 ## Features
 - Email/password registration and login
