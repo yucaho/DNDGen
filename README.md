@@ -19,7 +19,7 @@ D&D Character Generator is a full-stack web application that allows users to reg
 - Database: MongoDB
 
 ## Screenshots
-_Add screenshots here after running the app locally._
+<Pending screenshots when I get around to it>
 
 ## Folder Structure
 ```text
